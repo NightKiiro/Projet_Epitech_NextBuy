@@ -1,5 +1,13 @@
+<<<<<<< HEAD
 venv
 *.pdf
 *.zip
 datasets
 *.csv
+=======
+venv 
+*.pdf
+*.zip
+datasets
+*.csv
+>>>>>>> feat-dev/lorenzo
