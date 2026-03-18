@@ -23,7 +23,7 @@ Le projet comprend :
 │   ├── orders.csv  
 │   └── products.csv  
 ├── nextbuy.pdf  
-├── notebook_final.ipynb  
+├── notebook.ipynb  
 └── requirements.txt  
 
 
